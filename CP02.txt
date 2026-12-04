@@ -1,0 +1,5 @@
+ALVARO: Nos indicaron como requimiento que en esos campos de literal valor se pueda meter HTML con [CDATA] y con ello poder indicar negrita o salto de linea o tabulación. Creo que en el correo se puso que alto era cr tabulación tab…. 
+
+MIRE:Vale perfecto, entonces ¿en ese CP meto diferentes etiquetas para que se vea que se aplican correctamente (aunque visualmente no quede bien, solo para comprobar su implementación)?
+
+ALVARO: SI
